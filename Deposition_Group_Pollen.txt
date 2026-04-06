@@ -1,0 +1,14 @@
+Acer 0.05
+Ash 0.02
+Betula 0.01
+Fagus 0.057
+Hickory 0.03
+Juniperus 0.051
+Pinus 0.038
+Cotton 0.02
+Quercus 0.03
+Salix 0.018
+Ulmus 0.029
+Morus 0.03
+Platanus 0.03
+
